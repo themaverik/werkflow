@@ -6,8 +6,8 @@
 
 <p align="center">
   <strong>Business process automation with contracts.</strong><br />
-  A deterministic BPMN engine, a governed connector model, and cross-artifact
-  verification that catches broken process bundles before they deploy.
+  A deterministic BPMN engine and a governed connector model. Cross-artifact
+  verification of process bundles is in development and is not part of this repository.
 </p>
 
 <p align="center">
@@ -40,11 +40,10 @@ The engine is an explicit, auditable state machine. Individual activities can ca
 out to systems that are messy, slow, or probabilistic. The spine stays deterministic
 and replayable regardless of what happens at the edges.
 
-**Cross-artifact contract checking.**
-Werkflow verifies data-flow availability across BPMN, DMN, forms, and external
-interactions before deployment: every consumer of a variable has a producer that
-provably runs first. It is a static analysis with no network calls, so it runs on
-every save rather than at deploy time.
+**Cross-artifact contract checking (in development).**
+The goal is a static check, before deployment, that every consumer of a variable
+across BPMN, DMN, forms, and external interactions has a producer that runs first.
+This repository does not ship the checker.
 
 **No data model of its own.**
 Your ERP, your CRM, and your ledger remain the system of record. Werkflow holds the
